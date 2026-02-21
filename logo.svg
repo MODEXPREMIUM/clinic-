@@ -1,0 +1,14 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">Harborline Clinic Logo</title>
+  <desc id="logoDesc">Rounded square icon with a white medical pulse and cross on a teal gradient background.</desc>
+  <defs>
+    <linearGradient id="bg" x1="8" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#14AA8F"/>
+      <stop offset="1" stop-color="#0B6A59"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#bg)"/>
+  <path d="M14 35H24L28 27L34 41L39 30H50" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M19 17V25" stroke="white" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M15 21H23" stroke="white" stroke-width="3.2" stroke-linecap="round"/>
+</svg>
